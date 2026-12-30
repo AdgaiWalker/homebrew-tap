@@ -1,6 +1,6 @@
 # Homebrew Tap for DoraZoom
 
-Official Homebrew Cask tap for [DoraZoom](https://dorazoom.iwalk.pro/) (`macOS 14+`, Universal Apple Silicon & Intel).
+Official Homebrew Cask tap for [DoraZoom](https://dorazoom.goodloop.si/) (`macOS 14+`, Universal Apple Silicon & Intel).
 
 ## Install
 
